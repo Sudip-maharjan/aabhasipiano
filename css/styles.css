@@ -86,3 +86,6 @@ select {
 .piano_key--white {
   padding-top: 180px;
 }
+.piano_key--playing {
+  background-color: #ddd;
+}
